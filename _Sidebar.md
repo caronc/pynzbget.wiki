@@ -1,4 +1,4 @@
-# Life Made Easy
+# Core
 * [[set()|API_set]]
 * [[unset()|API_unset]]
 * [[get()|API_get]]
