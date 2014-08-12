@@ -4,7 +4,7 @@
 Removes a (global) variable referenced by NZBGet scripts.
 
 ##### Definition
-```
+```PYTHON
 unset(key, use_env=True, use_db=True)
 ```
 
