@@ -6,7 +6,7 @@ Can take a delimited string of paths and split it into a _normalized_ list. This
 * Linux absolute paths (_/an/absolute/path_)
 * Microsoft Windows relative paths (_a\relative\path_)
 * Microsoft Windows absolute paths (_C:\absolute\path_)
-* Microsoft Windows network paths (_\\network\path_)
+* Microsoft Windows network paths (_\\\\network\path_)
 
 This function was initially written to ease parsing input from end users where directories are included.  This function considers that spaces are valid (especially in Microsoft Windows paths) and allows you to easily define and parse path related variables defined in your script.
 
