@@ -12,7 +12,7 @@ unset(key, use_env=True, use_db=True)
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | key | string | **Yes** | The (case-insensitive) key that you want to unassociate/remove the value assigned to it.
-| use_env | boolean | No | Defaults to **True**<br />* When set to **True** the NZBP_X__KEY environment variable is removed as well.
+| use_env | boolean | No | Defaults to **True**<br />* When set to **True** the NZBPO_KEY environment variable is removed as well.
 | use_db | boolean | No | Default to **True**<br />* When set to **True** the key/value pair is removed from the _SQLite_ database as well.
 
 ##### Returns
