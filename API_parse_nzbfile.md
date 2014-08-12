@@ -16,7 +16,7 @@ parse_nzbfile(nzbfile, push_dnzb=True)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | --------- | -----------
-| nzbfile | string | **Yes** | The path to the nzbfile to be parsed. By default this is called automatically for you using the environment variables:<br />* _NZBPP_NZBFILENAME_ for Post Processing Scripts<br />* _NZBSP_FILENAME_ (for Scan Scripts. However this function remains available to you in the event you want to parse something else.
+| nzbfile | string | **Yes** | The path to the nzbfile to be parsed. By default this is called automatically for you using the environment variables:<br />* _NZBPP_NZBFILENAME_ for Post Processing Scripts<br />* _NZBNP_FILENAME_ (for Scan Scripts. However this function remains available to you in the event you want to parse something else.
 | push_dnzb | boolean | No | Starting at NZBGet v12.0 content retrieved from RSS feeds would not have an NZB-File to parse and therefore certain environment variables are set instead. By setting this value to **True** you make sure these environment variables are loaded using the content parsed from an NZBFile to make a common location for older scripts (not using this framework) to fetch their content from.
 
 ##### Returns
