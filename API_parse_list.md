@@ -40,9 +40,9 @@ categories = self.parse_list(self.get('SPECIALCATEGORIES'))
 If we're just using default options identified above, then the output would like this:
 ```JSON
   [
-    'tv',
-    'tv2',
-    'movies',
-    'music',
+    "tv",
+    "tv2",
+    "movies",
+    "music",
   ]
 ```
