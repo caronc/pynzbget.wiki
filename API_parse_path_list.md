@@ -11,7 +11,7 @@ Can take a delimited string of paths and split it into a _normalized_ list. This
 This function was initially written to ease parsing input from end users where directories are included.  This function considers that spaces are valid (especially in Microsoft Windows paths) and allows you to easily define and parse path related variables defined in your script.
 
 ##### Definition
-```
+```PYTHON
 parse_path_list(*args)
 ```
 
@@ -35,16 +35,17 @@ Consider the following defined in your NZBScript:
 ```
 Your actual script might look like this:
 You can ensure these values are defined by calling validate() at the start of your script:
-```
+```PYTHON
 if not validate('IMPORTANTPATHS'):
     return False
 
 paths = self.parse_path_list(self.get('IMPORTANTPATHS'))
-# If we're just using default values here, your output
-# might now look like this:
-#  [
-#    'C:\Program Files\My Secret Dir',
-#    '\\FILESERVER\important\dir',
-#  ]
+```
 
+If used the options defined above, then the output would look as follows:
+```JSON
+  [
+    "C:\Program Files\My Secret Dir",
+    "\\FILESERVER\important\dir",
+  ]
 ```
