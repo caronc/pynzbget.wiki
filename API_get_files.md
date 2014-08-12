@@ -48,9 +48,9 @@ This function _always_ returns a dictionary even if no results were found. The r
 }
 ```
 
-==== Example 1
+##### Example
+The following shows how you can preform a simple retrieval of files from within a Post-Process script:
 ```
-# A Simple Post-Process Retrieval of all video files
 files = self.get_files(
    self.directory,
    suffix_filter='.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso'
