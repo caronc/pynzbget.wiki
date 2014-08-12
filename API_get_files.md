@@ -4,7 +4,7 @@
 Retrieves a list of files given one or more directories. This script greatly simplifies file parsing which just about every NZBGet script needs to take advantage of at some point. The advantage of this wrapper is the returned results can be filtered by regular expressions, file prefixes and suffixes.
 
 ##### Definition
-```
+```PYTHON
 get_files(search_dir, regex_filter=None, prefix_filter=None,
           suffix_filter=None, fullstats=False, followlinks=False,
           min_depth=None, max_depth=None, case_sensitive=False)
@@ -25,32 +25,32 @@ get_files(search_dir, regex_filter=None, prefix_filter=None,
 
 ##### Returns
 This function _always_ returns a dictionary even if no results were found. The result structure looks as follows:
-```
+```PYTHON
 {
-   '/full/path/matched.mkv': {
-      'basename': 'matched.mkv',
-      'dirname': '/full/path',
+   "/full/path/matched.mkv": {
+      "basename": "matched.mkv",
+      "dirname": "/full/path",
       # Extensions are always in lowercase
-      'extension': mkv,
+      "extension": "mkv",
 
       # If fullstatus == True then the following 
       # additional content is provided (below)
 
       # filesize is in bytes
-      'filesize': 10000,
+      "filesize": 10000,
       # accessed date
-      'accessed': datetime(),
+      "accessed": datetime.datetime(),
       # created date
-      'created': datetime(),
+      "created": datetime.datetime(),
       # created date
-      'modified': datetime(),
+      "modified": datetime.datetime(),
    }
 }
 ```
 
 ##### Example
 The following shows how you can preform a simple retrieval of files from within a Post-Process script:
-```
+```PYTHON
 files = self.get_files(
    self.directory,
    suffix_filter='.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso'
