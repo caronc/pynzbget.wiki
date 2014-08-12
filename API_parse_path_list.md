@@ -10,6 +10,8 @@ Can take a delimited string of paths and split it into a _normalized_ list. This
 
 This function was initially written to ease parsing input from end users where directories are included.  This function considers that spaces are valid (especially in Microsoft Windows paths) and allows you to easily define and parse path related variables defined in your script.
 
+The supported delimiters are commas (**,**), pipes (**|**), semi-colons (**;**) and white space.
+
 ##### Definition
 ```PYTHON
 parse_path_list(*args)
