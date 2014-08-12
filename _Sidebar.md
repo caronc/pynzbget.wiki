@@ -7,7 +7,7 @@
 * [[validate()|API_validate]]
 * [[get_files()|API_get_files]]
 
-### Parsing
+### User Input Parsing
 * [[parse_path_list()|API_parse_path_list]]
 * [[parse_bool()|API_parse_bool]]
 * [[parse_list()|API_parse_list]]
