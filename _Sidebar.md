@@ -1,4 +1,5 @@
-# Core
+## API
+### Core
 * [[set()|API_set]]
 * [[unset()|API_unset]]
 * [[get()|API_get]]
@@ -6,13 +7,13 @@
 * [[validate()|API_validate]]
 * [[get_files()|API_get_files]]
 
-# Parsing
+### Parsing
 * [[parse_path_list()|API_parse_path_list]]
 * [[parse_bool()|API_parse_bool]]
 * [[parse_list()|API_parse_list]]
 * [[parse_nzbfile()|API_parse_nzbfile]]
 
-# Misc
+### Misc
 * [[get_api()|API_get_api]]
 * [[push_guess()|API_push_guess]]
 * [[pull_guess()|API_pull_guess]]
