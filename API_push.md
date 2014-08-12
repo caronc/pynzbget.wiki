@@ -4,7 +4,7 @@
 Pushes a variable to the NZBGet Server. This is an alternative to the [set()](API_set) function which passes values around outside of the server. Content that is pushed is also retrievable using the [get()](API_get) function.
 
 ##### Definition
-```
+```PYTHON
 push(key, value, use_env=True)
 ```
 
