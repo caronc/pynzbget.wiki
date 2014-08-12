@@ -1,7 +1,7 @@
 ## get()
 
 ##### Summary
-Retrieves a (global) variable passed from NZBGet (environment variable), another NZBGet Script (sqlite database) or just one previously set by the [set()](API_set) function.
+Retrieves a (global) variable passed from NZBGet (environment variable), another NZBGet Script (sqlite database) or just one previously set by the [set()](API_set) or [push()](API_push) function.
 
 ##### Definition
 ```
