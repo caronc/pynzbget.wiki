@@ -56,8 +56,7 @@ files = self.get_files(
    suffix_filter='.mkv,.avi,.divx,.xvid,.mov,.wmv,.mp4,.mpg,.mpeg,.vob,.iso'
 )
 
-# If the dictionary is just way to much info for you, that's okay too.
-# You see, all the legwork and filtering is done for you. You can just
-# use the keys() function to return 'just' the filenames themselves
+# If the dictionary more information then you require, you can just
+# use the keys() function afterwards instead to get a list of the (filtered) files.
 print files.keys()
 ```
