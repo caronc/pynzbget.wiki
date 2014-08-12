@@ -17,3 +17,5 @@
 * [[get_api()|API_get_api]]
 * [[push_guess()|API_push_guess]]
 * [[pull_guess()|API_pull_guess]]
+* [[push_dnzb()|API_push_dnzb]]
+* [[pull_dnzb()|API_pull_dnzb]]
