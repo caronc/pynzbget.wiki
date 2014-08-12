@@ -4,7 +4,7 @@
 Retrieves a (global) variable passed from NZBGet (environment variable), another NZBGet Script (sqlite database) or just one previously set by the [set()](API_set) or [push()](API_push) function.
 
 ##### Definition
-```
+```PYTHON
 get(key, default=None, use_env=True, use_db=True)
 ```
 
