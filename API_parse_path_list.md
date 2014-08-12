@@ -18,7 +18,7 @@ parse_path_list(*args)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| args | string,<br />_list_ or _tuple_ of strings | No | Pass in as many strings and list/tuples of strings as you want as input to this function. All arguments passed in are combined in final results.
+| args | string,<br />_list_ or _tuple_ of strings | No | Pass in as many strings and list/tuples of strings as you want as input to this function. All arguments passed in are combined when preparing the final results.
 
 ##### Returns
 This function always returns a _unique_ _list_ of the directories that were parsed from the input.
