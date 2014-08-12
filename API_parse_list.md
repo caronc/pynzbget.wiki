@@ -6,7 +6,7 @@ Takes one or more string(s) and/or lists of strings and seperates it into one un
 This function was initially written to ease parsing input from end users where tokens or individual entries are specified.
 
 ##### Definition
-```
+```PYTHON
 parse_list(*args)
 ```
 
@@ -30,18 +30,19 @@ Consider the following defined in your NZBScript:
 ```
 Your actual script might look like this:
 You can ensure these values are defined by calling validate() at the start of your script:
-```
+```PYTHON
 if not validate('SPECIALCATEGORIES'):
     return False
 
 categories = self.parse_list(self.get('SPECIALCATEGORIES'))
-# If we're just using default values here, your output
-# might now look like this:
-#  [
-#    'tv',
-#    'tv2',
-#    'movies',
-#    'music',
-#  ]
+```
 
+If we're just using default options identified above, then the output would like this:
+```JSON
+  [
+    'tv',
+    'tv2',
+    'movies',
+    'music',
+  ]
 ```
