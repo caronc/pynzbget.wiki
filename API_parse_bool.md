@@ -4,7 +4,7 @@
 Parses a boolean in a variety of formats. It can convert the string 'on' and 'off' and match it to the appropriate _True_ and _False_ value.  This can be said to 'yes' and 'no' as well as 'True' and 'False'. The function was written to simplify parsing choices made by the user in the NZBGet GUI and easily converting it to boolean values that are much easier to parse.
 
 ##### Definition
-```
+```PYTHON
 parse_bool(arg, default=False)
 ```
 
@@ -35,7 +35,7 @@ Consider the following defined in your NZBScript
 ```
 
 You can ensure these values are defined by calling validate() at the start of your script:
-```
+```PYTHON
 if not validate(['YESNOVARIABLENAME', 'ONOFFVARIABLENAME']):
     # logging reasons for a failure are not nessisary since validate()
     # will take care of that for you
