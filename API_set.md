@@ -4,7 +4,7 @@
 Sets a (global) variable that can be passed between NZBGet scripts.
 
 ##### Definition
-```
+```PYTHON
 set(key, value, use_env=True, use_db=True)
 ```
 
