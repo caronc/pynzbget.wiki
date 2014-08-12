@@ -4,7 +4,7 @@
 Used to verify that the adequate number of varariables have been defined or the correct version of NZBGet has been ment.
 
 ##### Definition
-```
+```PYTHON
 validate(keys=None, min_version=11, *args, **kwargs)
 ```
 
@@ -36,7 +36,7 @@ Consider the following defined in your NZBScript
 ```
 
 You can ensure these values are defined by calling validate() at the start of your script:
-```
+```PYTHON
 if not validate(['VARIABLENAME', 'ANOTHERVARIABLENAME']):
     # logging reasons for a failure are not nessisary since validate()
     # will take care of that for you
