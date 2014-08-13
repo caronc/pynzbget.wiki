@@ -1,7 +1,7 @@
 ## validate()
 
 ##### Summary
-Used to verify that the adequate number of varariables have been defined or the correct version of NZBGet has been ment.
+Used to verify that the adequate number of variables have been defined or the correct version of NZBGet has been met.
 
 ##### Definition
 ```PYTHON
@@ -11,7 +11,7 @@ validate(keys=None, min_version=11, *args, **kwargs)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| keys | string,<br />_list_ or _tuple_ of strings | No | Defaults to **None**<br />Identify one or more keys that 'must' be present for the script to function correctly. You do not need to consider environment variable prefixes (such as NZB??_) when passing keys into this function.
+| keys | string,<br />_list_ or _tuple_ of strings | No | Defaults to **None**<br />Identify one or more keys that 'must' be present for the script to function correctly. You do not need to consider environment variable prefixes (such as NZBPO_, NZBOP_, NZBPP_, etc) when passing keys into this function. The keys specified are 'not' case-sensitive. The key _tempdir_ will return the same as _TempDir_ and _TEMPDIR_.
 | min_version | int | No | Defaults to **11**<br />Specify the minimum version your script will support. The lowest value you can specify here is 11 because any earlier version won't even support this wrapper :).
 
 ##### Returns
