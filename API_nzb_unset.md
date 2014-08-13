@@ -1,11 +1,11 @@
-## unset()
+## nzb_unset()
 
 ##### Summary
 Removes a nzb meta variable previously defined.
 
 ##### Definition
 ```PYTHON
-unset(key, use_env=True)
+nzb_unset(key, use_env=True)
 ```
 
 ##### Parameters
