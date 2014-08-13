@@ -12,7 +12,7 @@ unset(key, use_env=True)
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | key | string | **Yes** | The (case-insensitive) key that you want to unassociate/remove the value assigned to it.
-| use_env | boolean | No | Defaults to **True**<br />* When set to **True** the NZBPO_KEY environment variable is removed as well.
+| use_env | boolean | No | Defaults to **True**<br />* When set to **True** the NZBBR_DNZB_KEY environment variable is removed as well.
 
 ##### Returns
 * **True** if the key/value pair was removed correctly
