@@ -40,6 +40,10 @@ class MyScript(PostProcessScript):
         final_dir = self.get('FINAL_DIR') # fetches NZBPP_FINAL_DIR
         temp_dir = self.get('TEMPDIR') # fetches NZBPO_TEMPDIR
 
+        # Keys are not case sensitive, so consider the 'Debug' option defined
+        # above.  You can fetch it like this:
+        debug = self.get('Debug') # or self.get('DEBUG') works too
+
         # Want an nzb/dnzb variable?
         propername = self.nzb_get('propername')
 
@@ -48,3 +52,31 @@ class MyScript(PostProcessScript):
         # Return None if you just have nothing bad or good to report
         return True
 ```
+To make your code easy to read, it would be a good idea to get in the habit of fetching system values in _uppercase_ and script specific options you defined at the top (such as Debug) in the same case sensitivity they were defined in. That way it'll be easy to locate all locations you fetch the variable from in your code.
+
+You can also use the [API_validate()](API_validate) function to verify the key are even set:
+```PYTHON
+
+from nzbget import PostProcessScript
+
+class MyScript(PostProcessScript):
+    """Inheriting PostProcessScript grants you access to of the API defined
+       throughout this wiki
+    """
+
+    def main(self, *args, **kwargs):
+        """Use validation when you've defined more then one option
+        """
+        if not self.validate(keys=(
+            'Debug',
+            'MyOptionA',
+            'MyOptionB')):
+            # Fail if your options aren't found
+            return False
+
+        # Write your code here knowing all of your options are correctly
+        # set in memory
+        return True
+```
+
+
