@@ -25,18 +25,20 @@
 * [[push_guess()|API_push_guess]]
 * [[pull_guess()|API_pull_guess]]
 
-### Scan Scripting
+### Script Specific
+##### Scan Scripting
 * [[push_nzbname()|API_push_nzbname]]
 * [[push_category()|API_push_category]]
 * [[push_priority()|API_push_priority]]
 * [[push_top()|API_push_top]]
 * [[push_paused()|API_push_paused]]
 
-### Queue Scripting
+##### Queue Scripting
 * [[push_mark()|API_push_mark]]
 
-### Post-Process Scripting
+##### Post-Process Scripting
 * [[deobfuscate()|API_deobfuscate]]
 * [[push_directory()|API_push_directory]]
 
-### Scheduler Scripting
+##### Scheduler Scripting
+_None_
