@@ -1,13 +1,13 @@
 ## Installation
 
-##### Minimum Requirements
+#### Minimum Requirements
 Before you develop any script at all, please consider that pynzbget:
 * requires that you have installed a version of python >= 2.4
 * only supports versions of NZBGet >= 11
 
 If you have lxml installed, pynzbget will automatically parse NZB-Files for you extracting meta information.
 
-##### Script Environment Setup
+#### Script Environment Setup
 * You will want to create a directory of the same name as your python script (without the .py).  For example, if your script is called **MyScript.py**, then you will want to create a directory entitled **MyScript**.
 * You will then just need the following to the head of your script file (_MyScript.py_):
 ```PYTHON
