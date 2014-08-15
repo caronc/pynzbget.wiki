@@ -9,6 +9,3 @@
 
 ### Development ###
 - [[Contributing]]
-
-### API ###
-- [[API]]
