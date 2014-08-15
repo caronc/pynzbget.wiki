@@ -69,9 +69,6 @@ class MyMultiScript(PostProcessScript, SchedulerScript):
         # above.  You can fetch it like this:
         debug = self.get('Debug') # or self.get('DEBUG') works too
 
-        # Want an nzb/dnzb variable?
-        propername = self.nzb_get('propername')
-
         # Return True if you were successful
         # Return False if you experienced a failure
         # Return None if you just have nothing bad or good to report
