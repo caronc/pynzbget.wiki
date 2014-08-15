@@ -1,0 +1,137 @@
+## Installation
+
+##### Minimum Requirements
+Before you develop any script at all, please consider that pynzbget:
+* requires that you have installed a version of python >= 2.4
+* only supports versions of NZBGet >= 11
+
+If you have lxml installed, pynzbget will automatically parse NZB-Files for you extracting meta information.
+
+##### Script Environment Setup
+* You will want to create a directory of the same name as your python script (without the .py).  For example, if your script is called **MyScript.py**, then you will want to create a directory entitled **MyScript**.
+* You will then just need the following to the head of your script file (_MyScript.py_):
+```PYTHON
+# The below example assumes your script is entitled MyScript.py
+import sys
+from os.path import join
+from os.path import dirname
+sys.path.insert(0, join(dirname(__file__), 'MyScript'))
+```
+* create an empty file entitled **__init__.py** and place it into the **MyScript** directory.
+* copy the **nzbget** directory provided here into your **MyScript** directory.
+* When you're all done, your directory tree should look something like this:
+```TREE
+.
+|-- MyScript
+|   |-- __init__.py
+|   `-- nzbget
+|       |-- Database.py
+|       |-- __init__.py
+|       |-- Logger.py
+|       |-- NZBGetAPI.py
+|       |-- PostProcessScript.py
+|       |-- QueueScript.py
+|       |-- ScanScript.py
+|       |-- SchedulerScript.py
+|       |-- ScriptBase.py
+|       `-- Utils.py
+`-- MyScript.py
+```
+
+#### MyScript.py Template
+Below is a simple example of what your (Post-Processing) MyScript.py template might look like:
+```PYTHON
+#!/usr/bin/env python
+# -*- encoding: utf-8 -*-
+###########################################################################
+### NZBGET POST-PROCESSING SCRIPT
+
+### OPTIONS
+# Enable debugging mode (yes, no).
+#
+# Logging will be much more verbose, but if you are experiencing issues,
+# developers and support staff will only be able to help you much easier
+# if they have this extra bit of detail in your logging output
+#Debug=no
+
+### NZBGET POST-PROCESSING SCRIPT
+###########################################################################
+# The below example assumes your script is entitled MyScript.py
+import sys
+from os.path import join
+from os.path import dirname
+sys.path.insert(0, join(dirname(__file__), 'MyScript'))
+
+class MyScript(PostProcessScript):
+    """A template PostProcessScript
+    """
+    def postprocess_main(self, *args, **kwargs):
+        """ This code is executed during an NZBGet post-processing event
+        """
+
+        if not self.validate(keys=('Debug', )):
+            return False
+
+        # #####################################
+        # TODO: write all of your code here
+        # #####################################
+
+        # Return True if you were successful
+        # Return False if you experienced a failure
+        # Return None if you just have nothing bad or good to report
+        return True
+
+    def main(self, *args, **kwargs):
+        """ Declare a main() so that you can test your script from the command
+        line. Development and debugging might be a lot easier. Also, by defining
+        a main(), you can provide more options by letting other people call your
+        script from the command line.
+        """
+
+        # #####################################
+        # TODO: write all of your code here
+        # #####################################
+
+        return True
+
+if __name__ == "__main__":
+    from sys import exit # needed for python < 2.6
+    from optparse import OptionParser
+
+    parser.add_option(
+        "-L",
+        "--logfile",
+        dest="logfile",
+        help="Send output to the specified logfile instead of stdout.",
+        metavar="FILE",
+    )
+    parser.add_option(
+        "-D",
+        "--debug",
+        action="store_true",
+        dest="debug",
+        help="Debug Mode",
+    )
+    options, _args = parser.parse_args()
+
+    # Parse our options
+    logger = options.logfile
+    if not logger:
+        # Default our logger to stdout
+        # True = stdout
+        # False = stderr
+        # None = <no logging at all>
+        logger = True
+
+    script = SubliminalScript(
+        logger=logger,
+        debug=options.debug,
+    )
+
+    # call run() and exit() using it's returned value
+    exit(script.run())
+```
+
+Ideally, if your going to support more then one entry point into the script, you might want to define a common function and call it from each entry point how you see fit.
+
+Good luck!
