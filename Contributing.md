@@ -6,9 +6,9 @@ I'm always looking for people to help make pynzbget even better, there are a num
 Setup guides, FAQ, the more information we have on the wiki the better.
 
 #### Development
-The only thing to keep in mind with _pynzbget_ is:
-* keep it backwards compatible for people running python v2.4
-* add your features without introducing dependencies unless you have a really good reason to do so! Keeping the framework easy to use and lightweight is it's primary objective.
+The only thing to keep in mind when developing new features and enhancments on _pynzbget_:
+* Keep the python code you develop backwards compatible for people still running python v2.4.
+* Add your features without introducing dependencies unless you have a really good reason to do so! Keeping the framework easy to use and lightweight is it's primary objective.
 
 ##### Tools Required
 - git
