@@ -4,7 +4,7 @@ Scheduler Scripts can be configured to run at regular intervals.
 ##### NZBGet Integration
 You need to define a proper header and optionally provide options/variables to the user interacting with your script.
 
-In the example below i setup a _Debug_ switch (and default it to _no_).  You should do the same in every script as Debug is automatically used in pynzbget to switch on all of the debug logging in the background for you. You just need to focus on what problem you are solving with your script instead.
+In the example below you'll observe a _Debug_ switch (and default it to _no_).  You should do the same in every script as _Debug_ is automatically used in pynzbget to switch on all of the debug logging in the background for you. You just need to focus on what problem you are solving with your script instead.
 ```
 #!/usr/bin/env python
 # -*- encoding: utf-8 -*-
@@ -19,7 +19,7 @@ In the example below i setup a _Debug_ switch (and default it to _no_).  You sho
 # if they have this extra bit of detail in your logging output
 #Debug=no
 
-### NZBGET POST-PROCESSING SCRIPT
+### NZBGET SCHEDULER SCRIPT
 ###########################################################################
 ```
 
