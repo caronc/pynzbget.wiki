@@ -180,6 +180,11 @@ class MyScript(PostProcessScript, QueueScript, ScanScript, SchedulerScript):
         """Write everything you'd have otherwise written for your scan
            script here.
         """
+
+    def scheduler_main(self, *args, **kwargs):
+        """Write everything you'd have otherwise written for your scheduler
+           script here.
+        """
 ```
 
 You can still use and define *main()* if you wish, It is always called in the event the script type version of the main isn't found.  It's also called when your calling your script from the command line:
