@@ -18,4 +18,4 @@ get(key, default=None, use_env=True, use_db=True)
 
 ##### Returns
 * The _Value_ successfully looked up
-* In the event the _Value_ was not found, the value identifed by the **default** variable is returned.  This is **None** if you didn't otherwise specify one.
+* In the event the _Value_ was not found, the value identified by the **default** variable is returned.  This is **None** if you didn't otherwise specify one.
