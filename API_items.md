@@ -3,7 +3,8 @@
 ##### Summary
 Retrieves all hashed configuration entries ***NZBPO_*** variables) as a list of tuples. The configuration entries will vary depending on what script mode you are in. 
 * If this was a Post Processing Script, then the configuration would also consist of all the **NZBPP_*** variables as well.
-* If this was a Scan Script, then the configuration would also consist of all the **NZBSP_*** variables as well.
+* If this was a Scheduler Script, then the configuration would also consist of all the **NZBSP_*** variables as well.
+* If this was a Scan Script, then the configuration would also consist of all the **NZBNP_*** variables as well.
 * If this was a Queue Script, then the configuration would also consist of all the **NZBNA_*** variables as well.
 
 ##### Definition
