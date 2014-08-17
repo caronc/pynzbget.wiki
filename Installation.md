@@ -98,6 +98,8 @@ if __name__ == "__main__":
     from sys import exit # needed for python < 2.6
     from optparse import OptionParser
 
+    # Support running from the command line
+    parser = OptionParser()
     parser.add_option(
         "-L",
         "--logfile",
