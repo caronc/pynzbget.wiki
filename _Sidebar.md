@@ -12,6 +12,7 @@
 * [[parse_path_list()|API_parse_path_list]]
 * [[parse_bool()|API_parse_bool]]
 * [[parse_list()|API_parse_list]]
+* [[parse_url()|API_parse_url]]
 
 ### NZB-File Processing
 * [[nzb_set()|API_nzb_set]]
