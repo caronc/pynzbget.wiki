@@ -9,7 +9,7 @@ Retrieves all hashed configuration entries ***NZBPO_*** variables) as a list of 
 
 ##### Definition
 ```PYTHON
-items(self, check_system=True, check_shared=True, use_db=True)
+items(check_system=True, check_shared=True, use_db=True)
 ```
 
 ##### Parameters
