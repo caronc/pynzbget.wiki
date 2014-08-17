@@ -16,6 +16,12 @@ import sys
 from os.path import join
 from os.path import dirname
 sys.path.insert(0, join(dirname(__file__), 'MyScript'))
+
+# Include all of your nzbget content after this:
+from nzbget import PostProcessScript
+from nzbget import SchedulerScript
+from nzbget import QueueScript
+from nzbget import ScanScript
 ```
 * create an empty file entitled **__init__.py** and place it into the **MyScript** directory.
 * copy the **nzbget** directory provided here into your **MyScript** directory.
@@ -61,6 +67,8 @@ import sys
 from os.path import join
 from os.path import dirname
 sys.path.insert(0, join(dirname(__file__), 'MyScript'))
+
+from nzbget import PostProcessScript
 
 class MyScript(PostProcessScript):
     """A template PostProcessScript
@@ -125,7 +133,7 @@ if __name__ == "__main__":
         # None = <no logging at all>
         logger = True
 
-    script = SubliminalScript(
+    script = MyScript(
         logger=logger,
         debug=options.debug,
     )
