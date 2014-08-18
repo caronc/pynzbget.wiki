@@ -3,7 +3,7 @@
 ##### Summary
 A powerful url parser that extracts all of the meta information from it. It's designed to parse input from the user passed in via NZBGet to eliminate any minor issues and simplify configuration by amalgamating, the port, host, user and password all into one.
 
-Valid Syntaxes are:
+Valid syntaxes are:
 * **{schema}**:://**{user}**@**{host}**:**{port}**/**{path}**/**{query}**
 * **{schema}**:://**{user}**:**{pass}**@**{host}**:**{port}**/**{path}**/**{query}**
 * **{schema}**:://**{host}**:**{port}**/**{path}**/**{query}**
