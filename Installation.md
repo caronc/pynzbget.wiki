@@ -141,7 +141,32 @@ if __name__ == "__main__":
     # call run() and exit() using it's returned value
     exit(script.run())
 ```
-
 Ideally, if your going to support more then one entry point into the script, you might want to define a common function and call it from each entry point how you see fit.
 
-Good luck!
+#### Logging
+Logging is automatically built right into pynzbget. It just uses the standard logging facility and sets itself up under then namespace **__name__**.
+
+The Logger is automatically formatted to conform to NZBGet requirements:
+```PYTHON
+# Logging works right out of the gate,
+self.logger.info('Print an INFO message to the NZBGet server')
+self.logger.warning('Print a WARNING message to the NZBGet server')
+self.logger.error('Print a ERROR message to the NZBGet server')
+
+# Some additional logging is in place to help with development
+# The following debug message will only be displayed in the users
+# NZBGet message screen 'if' they enable 'Debug' in the script options
+# or you force debug mode to be enabled by specifying it to true when
+# initializing your Script Class.
+self.logger.debug('Print a DEBUG message to the NZBGet server')
+
+# Further debugging detail is always helpful for development but not
+# always for the end user.  For that reason, the developers might
+# want to take advantage of the following:
+
+# Verbose Debug Mode
+self.logger.vdebug('Print a VERBOSE DEBUG message')
+
+# Very Verbose Debug Mode
+self.logger.vdebug('Print a VERY VERBOSE DEBUG message')
+```
