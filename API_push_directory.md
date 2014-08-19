@@ -1,11 +1,11 @@
 ## push_directory()
 
 ##### Summary
-Pushes an update to the **NZBPP_DIRECTORY** or **NZBPP_FINAL_DIR** environment variable to the server letting it know that it's changed.  You only want to do this if infact it has changed... If your script manipulates the content, movies it, etc; you will want to use this method to alert other scripts of the new location they should work out of.
+Pushes an update to the **NZBPP_DIRECTORY** or **NZBPP_FINAL_DIR** environment variable to the server letting it know that it's changed.  You only want to do this if you in fact altered it's value and physical location. Doing so allows other calling scripts (called after yours) to still have a working environment to work in.
 
 ##### Definition
 ```PYTHON
-push_dnzb(directory=None, final=False)
+push_directory(directory=None, final=False)
 ```
 
 ##### Parameters
@@ -15,5 +15,5 @@ push_dnzb(directory=None, final=False)
 | final | boolean | No | Defaults to **False**<br />* When set to **True** the the **NZBPP_FINAL_DIR** is pushed to the NZBGet server. If left at **False** the the **NZBPP_DIRECTORY** is pushed to the NZBGet server.
 
 ##### Returns
-* **True** if the values wer not pushed correctly.
+* **True** if the value was not pushed correctly.
 * **False** if the value could not be pushed due to an error.
