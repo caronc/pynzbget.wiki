@@ -1,16 +1,16 @@
 ## get_files()
 
-##### Summary
+#### Summary
 Retrieves a list of files given one or more directories. This script greatly simplifies file parsing which just about every NZBGet script needs to take advantage of at some point. The advantage of this wrapper is the returned results can be filtered by regular expressions, file prefixes and suffixes.
 
-##### Definition
+#### Definition
 ```PYTHON
 get_files(search_dir, regex_filter=None, prefix_filter=None,
           suffix_filter=None, fullstats=False, followlinks=False,
           min_depth=None, max_depth=None, case_sensitive=False)
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | search_dir | string,<br />list or tuple of string | **Yes** | Specify one or more _files_ or _directories_ here you wish to scan for content.
@@ -23,7 +23,7 @@ get_files(search_dir, regex_filter=None, prefix_filter=None,
 | max_depth | integer | No | Default to **None**<br />* When set to a (positive) integer value, it will represent the maximum directory depth to base results on. A value of **None** means there is no maximum depth restriction.
 | case_sensitive | boolean | No | Default to **False**<br />* When set to **True** _regex_filter_, _prefix_filter_ and _suffix_filter_ are much more restrictive by forcing exact matches based on the arguments specified.  If no filters were specified then this variable has no usage.
 
-##### Returns
+#### Returns
 This function _always_ returns a dictionary even if no results were found. The result structure looks as follows:
 ```PYTHON
 {
@@ -48,7 +48,7 @@ This function _always_ returns a dictionary even if no results were found. The r
 }
 ```
 
-##### Example
+#### Example
 The following shows how you can preform a simple retrieval of files from within a Post-Process script:
 ```PYTHON
 files = self.get_files(
