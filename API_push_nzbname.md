@@ -11,7 +11,7 @@ push_nzbname(nzbname=None)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| nzbname | string | No | The new nzbname you want alert the NZBGet server about. 
+| nzbname | string | No | The new nzbname you want alert the NZBGet server about. If no value is specified then the last one [set()](API_set) is used automatically.
 
 ##### Returns
 * **True** if the value was pushed correctly to the server.
