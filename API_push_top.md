@@ -1,7 +1,7 @@
 ## push_top()
 
 ##### Summary
-This is a flag indicating that the file will be added to the top of the queue or not. You can view it's current value from the environment variable **NZBNP_TOP** (or by just calling [get('TOP')](API_get)).
+This is a flag indicating that the file will be added to the top of the queue or not. You can view it's current value from the environment variable **NZBNP_TOP** or by calling **[get('TOP')](API_get)**.
 
 ##### Definition
 ```PYTHON
