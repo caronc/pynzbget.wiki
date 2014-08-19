@@ -15,5 +15,5 @@ push_directory(directory=None, final=False)
 | final | boolean | No | Defaults to **False**<br />* When set to **True** the the **NZBPP_FINAL_DIR** is pushed to the NZBGet server. If left at **False** the the **NZBPP_DIRECTORY** is pushed to the NZBGet server.
 
 ##### Returns
-* **True** if the value was not pushed correctly.
+* **True** if the value was pushed correctly to the server.
 * **False** if the value could not be pushed due to an error.
