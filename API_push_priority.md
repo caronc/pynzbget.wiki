@@ -22,7 +22,7 @@ push_priority(priority=None)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| priority | integer | No | The new priority to assign to this process
+| priority | integer | No | The new priority to assign to this process. If no value is specified then the last one [set()](API_set) is used automatically.
 
 ##### Returns
 * **True** if the value was pushed correctly to the server.
