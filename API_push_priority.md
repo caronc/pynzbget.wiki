@@ -1,6 +1,6 @@
 ## push_priority()
 
-##### Summary
+#### Summary
 Assigns a new priority to the current content being scanned.  The current priority can be retrieved by accessing the **NZBNP_PRIORITY** environment variable or by calling **[get('PRIORITY')](API_get)**.
 
 The following priorities are valid:
@@ -14,17 +14,17 @@ The following priorities are valid:
 | 100 | Very High
 | 900 | Force
 
-##### Definition
+#### Definition
 ```PYTHON
 push_priority(priority=None)
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | priority | integer | No | The new priority to assign to this process. If no value is specified then the last one [set()](API_set) is used automatically.
 
-##### Returns
+#### Returns
 * **True** if the value was pushed correctly to the server.
 * **False** if the value could not be pushed due to an error.
 
