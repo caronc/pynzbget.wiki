@@ -11,7 +11,7 @@ push_directory(directory=None, final=False)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| directory | string | No | The new directory you want alert the NZBGet server about. 
+| directory | string | No | The new directory you want alert the NZBGet server about. If no value is specified then the last one [set()](API_set) is used automatically.
 | final | boolean | No | Defaults to **False**<br />* When set to **True** the the **NZBPP_FINAL_DIR** is pushed to the NZBGet server. If left at **False** the the **NZBPP_DIRECTORY** is pushed to the NZBGet server.
 
 ##### Returns
