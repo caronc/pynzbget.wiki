@@ -1,7 +1,7 @@
 ## push_paused()
 
 ##### Summary
-This is a flag indicating that the file will be added in a paused state. You can view it's current value from the environment variable **NZBNP_PAUSED** (or by just calling [get('PAUSED')](API_get)).
+This is a flag indicating that the file will be added in a paused state. You can view it's current value from the environment variable **NZBNP_PAUSED** or by calling **[get('PAUSED')](API_get)**.
 
 ##### Definition
 ```PYTHON
