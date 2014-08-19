@@ -18,7 +18,7 @@ validate(keys=None, min_version=11, *args, **kwargs)
 * **True** if validation passed successfully
 * **False** if validation failed
 
-#### Example 1
+#### Example
 Consider the following defined in your NZBScript
 ```
 # OPTIONS
