@@ -1,22 +1,22 @@
 ## deobfuscate()
 
-##### Summary
-This function attempts to handle deobfuscated filesnames by using the NZB and DNZB environment variables set by NZBGet (or automatically parsed from NZB-Files).
+#### Summary
+This function attempts to handle deobfuscated filenames by using the NZB and DNZB environment variables set by NZBGet (or automatically parsed from NZB-Files).
 
-##### Definition
+#### Definition
 ```PYTHON
 deobfuscate(filename)
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | filename | string | **Yes** | A path to a filename that may or may not be obfuscated.
 
-##### Returns
+#### Returns
 This function always returns a filename to work with; if it was unable to deobfuscate it, or if the file simply wasn't obfuscated in the first place, the original filename may be returned.
 
-##### What Are Obfuscated Files?
+#### What Are Obfuscated Files?
 These are files that when downloaded look like this:
 ```
 # Obfuscated File
