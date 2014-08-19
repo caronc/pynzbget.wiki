@@ -1,7 +1,7 @@
 ## push_category()
 
 ##### Summary
-Pushes an update to the **NZBNP_CATEGORY** environment variable to the server letting it know that it's changed. Ideally, you'll only need to invoke this function if you (yourself) changed/altered it. This additionally adjusts the _category_ assigned to this process on the NZBGet Server itself.
+Assigns a new category to the current content being scanned. The currently assigned category can be access through the **NZBNP_CATEGORY** environment variable or by calling **[get('CATEGORY')](API_get)**. 
 
 ##### Definition
 ```PYTHON
