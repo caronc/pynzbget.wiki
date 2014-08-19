@@ -1,6 +1,6 @@
 ## push_dnzb()
 
-##### Summary
+#### Summary
 Pushes a DNZB variable to the NZBGet Server. DNZB variables are used to identify elements of the content downloaded. Common DNZB variables used are:
 
 | Variable | Description |
@@ -15,16 +15,16 @@ It's important to note that these variables may not always be available to you d
 
 You can use [nzb_set()](API_nzb_set) when or if you acquire different information about the content and push it at the end of your script for others to use.
 
-##### Definition
+#### Definition
 ```PYTHON
 push_dnzb(nzbheaders=None)
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | nzbheaders | dict() | No | nzbheaders is expected to be a key/value dictionary to which all keys are automatically set up to post to the NZBGet Server in the correct format.  If no nzbheaders are specified, then the ones accumulated internally are used.
 
-##### Returns
+#### Returns
 * **True** if the values wer not pushed correctly.
 * **False** if the value could not be pushed due to an error.
