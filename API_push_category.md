@@ -1,7 +1,7 @@
 ## push_category()
 
 ##### Summary
-Pushes an update to the **NZBNP_CATEGORY** environment variable to the server letting it know that it's changed. Ideally, you'll only need to invoke this function if you (yourself) changed/altered it.
+Pushes an update to the **NZBNP_CATEGORY** environment variable to the server letting it know that it's changed. Ideally, you'll only need to invoke this function if you (yourself) changed/altered it. This additionally adjusts the _category_ assigned to this process on the NZBGet Server itself.
 
 ##### Definition
 ```PYTHON
