@@ -1,6 +1,6 @@
 ## parse_url()
 
-##### Summary
+#### Summary
 A powerful url parser that extracts all of the meta information from it. It's designed to parse input from the user passed in via NZBGet to eliminate any minor issues and simplify configuration by amalgamating, the port, host, user and password all into one.
 
 Valid syntaxes are:
@@ -11,18 +11,18 @@ Valid syntaxes are:
 * **{schema}**:://**{host}**
 * **{host}**
 
-##### Definition
+#### Definition
 ```PYTHON
 parse_url(url, default_schema='http')
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | url | string | No | The URL you wish to parse.
 | default_schema | string | No | If no **{schema}** is present, then this is the default one applied.
 
-##### Returns
+#### Returns
 * This function returns _None_ if the content specified could not be correctly parsed.
 * If the content could successfully be parsed, then the following JSON is populated:
 ```PYTHON
@@ -70,7 +70,7 @@ parse_url(url, default_schema='http')
 }
 ```
 
-##### Example
+#### Example
 Consider the following defined in your NZBScript:
 ```
 # OPTIONS
