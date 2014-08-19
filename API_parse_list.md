@@ -1,24 +1,24 @@
 ## parse_list()
 
-##### Summary
+#### Summary
 Takes one or more string(s) and/or lists of strings and seperates it into one unique list based on a set of delmeters applied to it.  The delimiters used are as follows: comma (**,**), slash (**/**), backslash (**\**), colon (**:**), semi-colon (**;**), square-brackets (**[** and **]**), and white space.
 
 This function was initially written to ease parsing input from end users where tokens or individual entries are specified.
 
-##### Definition
+#### Definition
 ```PYTHON
 parse_list(*args)
 ```
 
-##### Parameters
+#### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
 | args | string,<br />_list_ or _tuple_ of strings | No | Pass in as many strings and list/tuples of strings as you want as input to this function. All arguments passed in are combined when preparing the final results.
 
-##### Returns
+#### Returns
 This function always returns a _unique_ _list_ of (case-sensitive) tokens that were parsed from the input.
 
-##### Example
+#### Example
 Consider the following defined in your NZBScript:
 ```
 # OPTIONS
