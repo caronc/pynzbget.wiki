@@ -11,7 +11,7 @@ push_category(category=None)
 ##### Parameters
 | Variable | Expected | Required | Description
 | -------- | -------- | -------- | -----------
-| category | string | No | The new category you want alert the NZBGet server about. 
+| category | string | No | The new category you want alert the NZBGet server about. If no value is specified then the last one [set()](API_set) is used automatically.
 
 ##### Returns
 * **True** if the value was pushed correctly to the server.
