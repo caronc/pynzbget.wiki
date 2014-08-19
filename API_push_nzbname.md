@@ -1,7 +1,7 @@
 ## push_nzbname()
 
 ##### Summary
-Pushes an update to the **NZBNP_NZBNAME** environment variable to the server letting it know that it's changed. Ideally, you'll only need to invoke this function if you (yourself) changed/altered it. This additionally adjusts the NZB-Name assigned to this process on the NZBGet Server itself.
+Assigns a new nzbname to the current content being scanned. The currently assigned category can be access through the **NZBNP_NZBNAME** environment variable or by calling **[get('NZBNAME')](API_get)**. 
 
 ##### Definition
 ```PYTHON
