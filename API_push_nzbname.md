@@ -1,7 +1,7 @@
 ## push_nzbname()
 
 ##### Summary
-Pushes an update to the **NZBNP_NZBNAME** environment variable to the server letting it know that it's changed.  You only want to do this has if in fact it has changed. Change occurs when you make it that way.
+Pushes an update to the **NZBNP_NZBNAME** environment variable to the server letting it know that it's changed. Ideally, you'll only need to invoke this function if you (yourself) changed/altered it.
 
 ##### Definition
 ```PYTHON
@@ -14,5 +14,5 @@ push_nzbname(nzbname=None)
 | nzbname | string | No | The new nzbname you want alert the NZBGet server about. 
 
 ##### Returns
-* **True** if the value was not pushed correctly.
+* **True** if the value was pushed correctly to the server.
 * **False** if the value could not be pushed due to an error.
