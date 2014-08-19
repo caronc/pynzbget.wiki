@@ -1,7 +1,7 @@
 ## push_priority()
 
 ##### Summary
-Pushes an update to the **NZBNP_PRIORITY** environment variable to the server letting it know that it's changed. This additionally adjusts its value on the NZBGet Server itself for this instance.
+Assigns a new priority to the current content being scanned.  The current priority can be retrieved by accessing the **NZBNP_PRIORITY** environment variable or by calling **[get('PRIORITY')](API_get)**.
 
 The following priorities are valid:
 
