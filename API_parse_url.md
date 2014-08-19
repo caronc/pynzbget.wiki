@@ -81,7 +81,6 @@ Consider the following defined in your NZBScript:
 #WebServer=https://anonymous:testpass@example.com/api/?say=hello world
 ```
 Your actual script might look like this:
-You can ensure these values are defined by calling validate() at the start of your script:
 ```PYTHON
 if not validate('WebServer'):
     return False
