@@ -149,6 +149,7 @@ Logging is automatically built right into pynzbget. It just uses the standard lo
 The Logger is automatically formatted to conform to NZBGet requirements:
 ```PYTHON
 # Logging works right out of the gate,
+self.logger.detail('Print a DETAIL message to the NZBGet server')
 self.logger.info('Print an INFO message to the NZBGet server')
 self.logger.warning('Print a WARNING message to the NZBGet server')
 self.logger.error('Print a ERROR message to the NZBGet server')
