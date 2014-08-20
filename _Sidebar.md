@@ -6,6 +6,7 @@
 * [[items()|API_items]]
 * [[push()|API_push]]
 * [[validate()|API_validate]]
+* [[health_check()|API_health_check]]
 * [[get_files()|API_get_files]]
 
 ### User Input Parsing
