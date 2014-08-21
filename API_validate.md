@@ -5,7 +5,7 @@ Used to verify that the adequate number of variables have been defined or the co
 
 #### Definition
 ```PYTHON
-validate(keys=None, min_version=11, *args, **kwargs)
+validate(keys=None, min_version=11)
 ```
 
 #### Parameters
