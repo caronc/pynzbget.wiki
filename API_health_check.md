@@ -40,9 +40,9 @@ class MyScript(PostProcessScript):
         """
 
         if not self.health_check()
-            # Content was never unpacked, there is nothing to scan, but there is
-            # also no reason to fail because we just simply can't process against
-            # anything
+            # Content was never unpacked, there is nothing to Post-Process
+            # but there is also no reason to fail (return False) since
+            # there isn't anything we can do anyway.
             return None
 
         # Write your code here knowing all of your options are correctly
