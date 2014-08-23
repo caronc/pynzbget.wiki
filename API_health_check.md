@@ -9,7 +9,7 @@ Used to verify the state of the download such as if it was unpacked successfully
 health_check(is_unpacked=True, has_archive=False)
 
 # General Definition
-health_check()
+health_check(is_unpacked=False, has_archive=False)
 ```
 
 #### Parameters
