@@ -54,7 +54,7 @@ class MyScript(PostProcessScript):
 ```
 To make your code easy to read, it would be a good idea to get in the habit of fetching system values in _uppercase_ and script specific options you defined at the top (such as Debug) in the same case sensitivity they were defined in. That way it'll be easy to locate all locations you fetch the variable from in your code.
 
-You can also use the [API_validate()](API_validate) function to verify the key are even set:
+You can also use the [API_validate()](API_validate) function to verify the options are correctly set. You can also use the API_health_check()](API_health_check) to check that content can even be scanned:
 ```PYTHON
 
 from nzbget import PostProcessScript
@@ -75,7 +75,9 @@ class MyScript(PostProcessScript):
             return False
 
         if not self.health_check()
-            # Content was never unpacked, there is nothing to scan
+            # Content was never unpacked, there is nothing to Post-Process
+            # but there is also no reason to fail (return False) since
+            # there isn't anything we can do anyway.
             return None
 
         # Write your code here knowing all of your options are correctly
