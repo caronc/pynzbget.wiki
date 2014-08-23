@@ -74,6 +74,10 @@ class MyScript(PostProcessScript):
             # Fail if your options aren't found
             return False
 
+        if not self.health_check()
+            # Content was never unpacked, there is nothing to scan
+            return None
+
         # Write your code here knowing all of your options are correctly
         # set in memory
         return True
