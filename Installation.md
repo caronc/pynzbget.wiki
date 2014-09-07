@@ -73,9 +73,78 @@ from nzbget import PostProcessScript
 class MyScript(PostProcessScript):
     """A template PostProcessScript
     """
+
+    def main(self, *args, **kwargs):
+        """ Declare a main() so that you can test your script from the command
+        line. Development and debugging might be a lot easier. Also, by defining
+        a main(), you can provide more options by letting other people call your
+        script from the command line.
+        """
+        if not self.health_check()
+            # Content was never unpacked, there is nothing to Post-Process
+            # but there is also no reason to fail (return False) since
+            # there isn't anything we can do anyway. Perhaps your script
+            # might do something else in this case.
+            return None
+
+        if not self.validate(keys=('Debug', )):
+            return False
+
+        # #####################################
+        # TODO: write all of your code here
+        # #####################################
+
+        # Return True if you were successful
+        # Return False if you experienced a failure
+        # Return None if you just have nothing bad or good to report
+        return True
+
+script = MyScript(
+    logger=logger,
+    debug=options.debug,
+)
+
+# call run() and exit() using it's returned value
+exit(script.run())
+```
+
+Below is the same (Post-Processing) script as above except it allows for a CLI interface for testing  MyScript.py template might look like:
+```PYTHON
+#!/usr/bin/env python
+# -*- encoding: utf-8 -*-
+###########################################################################
+### NZBGET POST-PROCESSING SCRIPT
+
+### OPTIONS
+# Enable debugging mode (yes, no).
+#
+# Logging will be much more verbose, but if you are experiencing issues,
+# developers and support staff will only be able to help you much easier
+# if they have this extra bit of detail in your logging output
+#Debug=no
+
+### NZBGET POST-PROCESSING SCRIPT
+###########################################################################
+# The below example assumes your script is entitled MyScript.py
+import sys
+from os.path import join
+from os.path import dirname
+sys.path.insert(0, join(dirname(__file__), 'MyScript'))
+
+from nzbget import PostProcessScript
+
+class MyScript(PostProcessScript):
+    """A template PostProcessScript
+    """
     def postprocess_main(self, *args, **kwargs):
         """ This code is executed during an NZBGet post-processing event
         """
+        if not self.health_check()
+            # Content was never unpacked, there is nothing to Post-Process
+            # but there is also no reason to fail (return False) since
+            # there isn't anything we can do anyway. Perhaps your script
+            # might do something else in this case.
+            return None
 
         if not self.validate(keys=('Debug', )):
             return False
