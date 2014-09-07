@@ -1,7 +1,7 @@
 ## parse_list()
 
 #### Summary
-Takes one or more string(s) and/or lists of strings and seperates it into one unique list based on a set of delmeters applied to it.  The delimiters used are as follows: comma (**,**), slash (**/**), backslash (**\**), colon (**:**), semi-colon (**;**), square-brackets (**[** and **]**), and white space.
+Takes one or more string(s) and/or lists of strings and seperates it into one unique list based on a set of delmeters applied to it.  The delimiters used are as follows: comma (**,**), semi-colon (**;**), square-brackets (**[** or **]**), and/or white space.
 
 This function was initially written to ease parsing input from end users where tokens or individual entries are specified.
 
