@@ -108,7 +108,7 @@ script = MyScript(
 exit(script.run())
 ```
 
-Below is the same (Post-Processing) script as above except it allows for a CLI interface for testing  MyScript.py template might look like:
+Below is the same (Post-Processing) script as above except it allows for a Command Line Interface (CLI) for testing your script:
 ```PYTHON
 #!/usr/bin/env python
 # -*- encoding: utf-8 -*-
