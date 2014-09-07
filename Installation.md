@@ -52,6 +52,16 @@ Below is a simple example of what your (Post-Processing) MyScript.py template mi
 ###########################################################################
 ### NZBGET POST-PROCESSING SCRIPT
 
+# Your Script Title Goes Here
+#
+# Describe your script here
+#
+# Info about MyScript.py:
+# Author: Your Name (your@email.address).
+# Date: Fri, Sep 6th, 2014.
+# License: GPLv3 (http://www.gnu.org/licenses/gpl.html).
+# Script Version: 0.0.1.
+
 ### OPTIONS
 # Enable debugging mode (yes, no).
 #
@@ -80,7 +90,7 @@ class MyScript(PostProcessScript):
         a main(), you can provide more options by letting other people call your
         script from the command line.
         """
-        if not self.health_check()
+        if not self.health_check():
             # Content was never unpacked, there is nothing to Post-Process
             # but there is also no reason to fail (return False) since
             # there isn't anything we can do anyway. Perhaps your script
@@ -115,6 +125,16 @@ Below is the same (Post-Processing) script as above except it allows for a Comma
 ###########################################################################
 ### NZBGET POST-PROCESSING SCRIPT
 
+# Your Script Title Goes Here
+#
+# Describe your script here
+#
+# Info about MyScript.py:
+# Author: Your Name (your@email.address).
+# Date: Fri, Sep 6th, 2014.
+# License: GPLv3 (http://www.gnu.org/licenses/gpl.html).
+# Script Version: 0.0.1.
+
 ### OPTIONS
 # Enable debugging mode (yes, no).
 #
@@ -139,7 +159,7 @@ class MyScript(PostProcessScript):
     def postprocess_main(self, *args, **kwargs):
         """ This code is executed during an NZBGet post-processing event
         """
-        if not self.health_check()
+        if not self.health_check():
             # Content was never unpacked, there is nothing to Post-Process
             # but there is also no reason to fail (return False) since
             # there isn't anything we can do anyway. Perhaps your script
