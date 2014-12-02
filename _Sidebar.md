@@ -25,7 +25,9 @@
 * [[parse_nzbfile()|API_parse_nzbfile]]
 
 ### Misc
-* [[get_api()|API_get_api]]
+* [[api_add_nzb()|API_api_add_nzb]]
+* [[api_get_logs()|API_api_get_logs]]
+* [[api_get_statistics()|API_api_get_statistics]]
 * [[push_guess()|API_push_guess]]
 * [[pull_guess()|API_pull_guess]]
 
