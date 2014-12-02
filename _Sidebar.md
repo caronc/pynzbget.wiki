@@ -25,9 +25,8 @@
 * [[parse_nzbfile()|API_parse_nzbfile]]
 
 ### Misc
-* [[api_add_nzb()|API_api_add_nzb]]
-* [[api_get_logs()|API_api_get_logs]]
-* [[api_get_statistics()|API_api_get_statistics]]
+* [[add_nzb()|API_add_nzb]]
+* [[get_logs()|API_get_logs]]
 * [[push_guess()|API_push_guess]]
 * [[pull_guess()|API_pull_guess]]
 
@@ -45,6 +44,7 @@
 ##### Post-Process Scripting
 * [[deobfuscate()|API_deobfuscate]]
 * [[push_directory()|API_push_directory]]
+* [[get_statistics()|API_get_statistics]]
 
 ##### Scheduler Scripting
 * [[get_task()|API_get_task]]
