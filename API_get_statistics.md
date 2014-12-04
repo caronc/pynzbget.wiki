@@ -15,7 +15,7 @@ get_statistics(nzbid=None)
 | nzbid | int | No | Optionally override the default NZB ID assigned to the Post-Process running.  Leaving this value to None uses the current one. Unless you know what your doing, it's much better to not set this value and leave it set to _None_.
 
 #### Returns
-This function returns a dictionary if statistics were found.  Otherwise _None_ is returned.. The result structure looks as follows (if successful):
+This function returns a dictionary if statistics were found.  Otherwise _None_ is returned. The result structure looks as follows (if successful):
 ```PYTHON
 {
     # File Download Size (in MB)
