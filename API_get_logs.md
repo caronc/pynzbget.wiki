@@ -5,7 +5,7 @@ Queries the NZBGet API server for a list of the latest log entries.
 
 #### Definition
 ```PYTHON
-get_logs(self, max_lines=1000, oldest_first=True)
+get_logs(max_lines=1000, oldest_first=True)
 ```
 
 #### Parameters
