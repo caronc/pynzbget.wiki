@@ -11,6 +11,11 @@ Valid syntaxes are:
 * **{schema}**:://**{host}**
 * **{host}**
 
+You can also use query string (GET Style) parameters too such as:
+
+* **{schema}**:://**{host}**?**key**=**val**
+* **{schema}**:://**{host}**?**key1**=**val1**&**key2**=**val2**&**key3**=**val3**
+
 #### Definition
 ```PYTHON
 parse_url(url, default_schema='http')
@@ -67,6 +72,10 @@ parse_url(url, default_schema='http')
    # can be sure the URL meets any standards required for posting to a
    # remote server.
    "url": "http://localhost",
+
+   # A dictionary of all key/value pairs specified in the url
+   # The dictionary is empty if there were none specified.
+   "qsd": {}
 }
 ```
 
@@ -99,6 +108,7 @@ If used the options defined above, then the output would look as follows:
     "query": "?say=hello%20world",
     "schema": "https",
     "fullpath": "/api/?say=hello%20world",
-    "url": "https://anonymous:testpass@example.com/api/?say=hello%20world"
+    "url": "https://anonymous:testpass@example.com/api/?say=hello%20world",
+    "qsd": { "say": "hello%20world" }
   }
 ```
