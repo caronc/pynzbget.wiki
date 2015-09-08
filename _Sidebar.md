@@ -48,3 +48,6 @@
 
 ##### Scheduler Scripting
 * [[get_task()|API_get_task]]
+
+##### Feed Scripting
+* [[get_feed()|API_get_feed]]
