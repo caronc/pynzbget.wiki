@@ -4,6 +4,7 @@
 - [[Scan Scripts]]
 - [[Queue Scripts]]
 - [[Scheduler Scripts]]
+- [[Feed Scripts]]
 - [[Multi Scripts]]
 - [[FAQ]]
 
