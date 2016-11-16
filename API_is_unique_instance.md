@@ -38,9 +38,10 @@ class SleepScript(SchedulerScript):
 
         # Our code will only reach here if we truly are the only process
         # of it's kind in memory. If a second instance gets spawned 
-        # (presumably called from NZBGets Scheduler when another defined
-        # interval is reached), the script will have gracefully exited already
-        # by this point because of is_unique_instance()
+        # (presumably called from NZBGet's Scheduler when another defined
+        # interval is reached), the newly spawned script will gracefully
+        # exit on the is_unique_instance() call and this script will still
+        # continue to run.
 
         while True:
             # Create an Infinite Loop
