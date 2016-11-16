@@ -89,3 +89,32 @@ class MyScript(SchedulerScript):
         # set in memory
         return True
 ```
+
+You can configure the Scheduler Script to run indefinitely as well (well... at least for the entire duration of NZBGet's lifespan).  A function called [is_unique_instance()](API_is_unique_instance) makes this possible. Here is an example:
+```PYTHON
+
+from nzbget import SchedulerScript
+
+class SleepScript(SchedulerScript):
+    """ A Test Scheduler Script to demonstrate how the
+        is_unique_instance() works.
+    """
+    def scheduler_main(self, *args, **kwargs):
+        """Scheduler
+        """
+        # Ensure we're unique
+        is_unique_instance()
+
+        # Our code will only reach here if we truly are the only process
+        # of it's kind in memory. If a second instance gets spawned 
+        # (presumably called from NZBGet's Scheduler when another defined
+        # interval is reached), the script will have gracefully exited already
+        # by this point because of is_unique_instance()
+
+        while True:
+            # Create an Infinite Loop and process all you want
+            self.logger.info('Ping')
+            # Sleep
+            sleep(1.0)
+
+```
