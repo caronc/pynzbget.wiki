@@ -8,6 +8,7 @@
 * [[validate()|API_validate]]
 * [[health_check()|API_health_check]]
 * [[get_files()|API_get_files]]
+* [[is_unique_instance()|API_is_unique_instance]]
 
 ### User Input Parsing
 * [[parse_path_list()|API_parse_path_list]]
