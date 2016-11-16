@@ -102,14 +102,16 @@ class SleepScript(SchedulerScript):
     def scheduler_main(self, *args, **kwargs):
         """Scheduler
         """
-        # Ensure we're unique
+        # Ensure we're unique; if we aren't, we'll exit here and let the
+        # first (original) process continue to do it's thing.
         is_unique_instance()
 
         # Our code will only reach here if we truly are the only process
         # of it's kind in memory. If a second instance gets spawned 
         # (presumably called from NZBGet's Scheduler when another defined
-        # interval is reached), the script will have gracefully exited already
-        # by this point because of is_unique_instance()
+        # interval is reached), the newly spawned script will gracefully
+        # exit on the is_unique_instance() call and this script will still
+        # continue to run.
 
         while True:
             # Create an Infinite Loop and process all you want
