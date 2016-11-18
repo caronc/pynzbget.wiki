@@ -112,9 +112,12 @@ class SleepScript(SchedulerScript):
         # interval is reached), the newly spawned script will gracefully
         # exit on the is_unique_instance() call and this script will still
         # continue to run.
+        while is_unique_instance(die_on_fail=False):
+            # Create an Infinite Loop and process all you want.
+            # is_unique_instance() will always return True unless someone
+            # removes or tampers with your PID-File outside of your
+            # program.  So it's a good idea to call it frequently.
 
-        while True:
-            # Create an Infinite Loop and process all you want
             self.logger.info('Ping')
             # Sleep
             sleep(1.0)
