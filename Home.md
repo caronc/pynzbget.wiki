@@ -6,6 +6,7 @@
 - [[Scheduler Scripts]]
 - [[Feed Scripts]]
 - [[Multi Scripts]]
+- [[Configuration Actions]]
 - [[FAQ]]
 
 ### Development ###
