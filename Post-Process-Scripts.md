@@ -87,6 +87,6 @@ class MyScript(PostProcessScript):
 
 ##### Automation
 Post-Process scripts automatically do the following for you:
-* Attempt to change into the directory defined by **NZBPP_DIRECTORY**.  If that fails it attempts to change into the **NZBPP_FINAL_DIR**.
-* Attempts to retrieve all of the NZB information passed from NZBGet within the environment variables NZBPO__DNZB_**KEYWORD**. These are usually set in the event content was retrieved via an RSS feed. In addition to this, if an NZB-File is found, it's contents are automatically parsed and additionally stored into the same internal NZB Hash Table.  **NZBPO__DNZB_** environment variables will always over-ride the ones found in the nzb file. You can retrieve all of these values using the [nzb_get()](API_nzb_get) and [nzb_set()](API_nzb_set) methods.
+* Attempt to change into the directory defined by **NZBPP\_DIRECTORY**.  If that fails it attempts to change into the **NZBPP\_FINAL\_DIR**.
+* Attempts to retrieve all of the NZB information passed from NZBGet within the environment variables NZBPP\_DNZB\_**KEYWORD**. These are usually set in the event content was retrieved via an RSS feed. In addition to this, if an NZB-File is found, it's contents are automatically parsed and additionally stored into the same internal NZB Hash Table.  **NZBPO\_DNZB_** environment variables will always over-ride the ones found in the nzb file. You can retrieve all of these values using the [nzb_get()](API_nzb_get) and [nzb_set()](API_nzb_set) methods.
 
