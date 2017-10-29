@@ -1,7 +1,9 @@
 ## Multi Scripts
 One of the best features the _pynzbget_ framework offers you is the ability to still support NZBGet's multi-script feature.  This means you can write a single script that can sustain more then one script time. 
 
-##### NZBGet Integration
+Scripts can also be intgrated into SABnzbd too!
+
+### NZBGet Integration
 Multi-Script configuration is usually broken down into 2 categories. First you'll want to define all of your global options, and then for each script type you plan on supporting, you'll want to additionally include options specific for just that type.
 
 But first, you'll need to define a proper header which tells NZBGet what script types you intend on supporting. Simply put a forward slash (/) to delimit all of your supported types:
@@ -39,7 +41,6 @@ In the example below you'll observer a Multi-Script that supports both the _Sche
 ###########################################################################
 ```
 
-##### Declaration
 Now, the declaration just varies slightly from before:
 
 ```PYTHON
@@ -260,7 +261,7 @@ if __name__ == "__main__":
     # call run() and exit() using it's returned value
     exit(script.run())
 ```
-##### SABnzbd Integration
+### SABnzbd Integration
 Multi-Scripts also support SABnzbd Post Processing. You can merge (for example) support for Post-Processing in NZBGet and SABnzbd! Here is an example:
 
 First NZBGet Users might want to define their file header; SABnzbd will gracefully ignore this:
