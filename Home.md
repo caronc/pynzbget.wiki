@@ -14,7 +14,7 @@ The following script types are used with [NZBGet](https://nzbget.net/).
 
 #### SABnzbd ####
 The following script types are used with [SABnzbd](http://sabnzbd.org/).
-- **[[SABnzbd Post-Process Scripts]]**: These are scripts that execute after a download completes.
+- **[[Post-Process Scripts|SAB_PostProcessScripts]]**: These are scripts that execute after a download completes.
 
 ### Development ###
 - **[[Contributing]]**
