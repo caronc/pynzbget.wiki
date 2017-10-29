@@ -6,10 +6,10 @@ Multi-Script configuration is usually broken down into 2 categories. First you'l
 
 But first, you'll need to define a proper header which tells NZBGet what script types you intend on supporting. Simply put a forward slash (/) to delimit all of your supported types:
 
-In the example below you'll observer a Multi-Script that supports both the _Scheduler_ and _Post Process_ features of NZBGet.  You will additioanlly see a _Debug_ switch (and default it to _no_).  You should add this in every script as Debug you create since it is automatically used in pynzbget framework. Having it enabled will greatly increase the log output of yoru script, but it can be vital in trying to diagnose any ssue you may or may not have.
+In the example below you'll observer a Multi-Script that supports both the _Scheduler_ and _Post Process_ features of NZBGet.  You will additionally see a _Debug_ switch (and default it to _no_).  You should add this in every script as Debug you create since it is automatically used in pynzbget framework. Having it enabled will greatly increase the log output of your script, but it can be vital in trying to diagnose any issue you may or may not have.
 ```
 #!/usr/bin/env python
-# -*- encoding: utf-8 -*-
+# -*- coding: utf-8 -*-
 ###########################################################################
 ### NZBGET SCHEDULER/POST-PROCESSING SCRIPT
 
@@ -259,4 +259,81 @@ if __name__ == "__main__":
 
     # call run() and exit() using it's returned value
     exit(script.run())
+```
+##### SABnzbd Integration
+Multi-Scripts also support SABnzbd Post Processing. You can merge (for example) support for Post-Processing in NZBGet and SABnzbd! Here is an example:
+
+First NZBGet Users might want to define their file header; SABnzbd will gracefully ignore this:
+```
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+###########################################################################
+### NZBGET POST-PROCESSING SCRIPT
+
+### OPTIONS
+# Enable debugging mode (yes, no).
+#
+# Logging will be much more verbose, but if you are experiencing issues,
+# developers and support staff will only be able to help you much easier
+# if they have this extra bit of detail in your logging output
+#Debug=no
+
+# A very important variable only needed during Post-Processing Scripts
+#
+# More details on this variable you want users to provide
+#MyPostProcessingVar=Great
+
+### NZBGET POST-PROCESSING SCRIPT
+###########################################################################
+```
+
+Here is where the magic happens:
+
+```PYTHON
+from nzbget import PostProcessScript
+from nzbget import SABPostProcessScript
+
+class MyMultiScript(PostProcessScript, SABPostProcessScript):
+    """Inherits both the PostProcessScript and the SABPostProcessScript
+       This grants you all of the methods of the pynzbget framework
+       in addition to all the functions just used by each inherited
+       script. 
+    """
+
+    def postprocess_main(self, *args, **kwargs):
+        """Write everything you'd have otherwise written for your post-process
+           script here.
+        """
+
+        # If you used the configuration identified above, then you can do this:
+        myVar = self.get('MyPostProcessingVar') # returns 'Great'
+
+        # Want a specific variable from the NZBPO_.*, NZBPP_.* environment?
+        final_dir = self.get('FINAL_DIR') # fetches NZBPP_FINAL_DIR
+        temp_dir = self.get('TEMPDIR') # fetches NZBPO_TEMPDIR
+
+        # Keys are not case sensitive, so consider the 'Debug' option defined
+        # above.  You can fetch it like this:
+        debug = self.get('Debug') # or self.get('DEBUG') works too
+
+        # Return True if you were successful
+        # Return False if you experienced a failure
+        # Return None if you just have nothing bad or good to report
+        return True
+
+    def sabnzbd_postprocess_main(self, *args, **kwargs):
+        """Write everything you'd have otherwise written for your SABnzbd
+           script here.
+        """
+
+        # Want a specific variable from the SAB_.* environment?
+        taskid = self.get('nzo_id') # fetches SAB_NZO_ID
+        final_dir = self.get('complete_dir') # fetches SAB_COMPLETE_DIR
+
+        # Write your custom code here
+
+        # Return True if you were successful
+        # Return False if you experienced a failure
+        # Return None if you just have nothing bad or good to report
+        return True
 ```
