@@ -2,8 +2,10 @@
 
 #### Minimum Requirements
 Before you develop any script at all, please consider that pynzbget:
+
 * requires that you have installed a version of Python >= 2.4
-* only supports versions of NZBGet >= 11
+* NZBGet users must be running versions of NZBGet >= 11
+* SABnzbd users must be running version >= 2.3.0
 
 If you have lxml installed, pynzbget will automatically parse NZB-Files for you extracting meta information.
 
